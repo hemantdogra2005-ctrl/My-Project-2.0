@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore undergraduate and postgraduate courses offered at National College.">
+    <title>Courses - National College</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+    <div id="preloader"><div class="loader"><div class="loader-circle"></div><div class="loader-circle"></div><div class="loader-circle"></div></div></div>
+
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <a href="tel:+911234567890"><i class="fas fa-phone-alt"></i> +91-123-456-7890</a>
+                    <a href="mailto:info@nationalcollege.edu"><i class="fas fa-envelope"></i> info@nationalcollege.edu</a>
+                    <a href="#"><i class="fas fa-map-marker-alt"></i> Campus Map</a>
+                </div>
+                <div class="col-md-4 text-end top-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" alt="College Logo" onerror="this.style.display='none'">
+                <div class="brand-text"><h4>National College</h4><span>of Excellence</span></div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><div class="search-bar ms-2"><input type="text" class="form-control" placeholder="Search..."><button type="button" aria-label="Search"><i class="fas fa-search"></i></button></div></li>
+                    <li class="nav-item ms-2"><button class="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-banner">
+        <div class="container text-center">
+            <h1 class="fade-in">Our Courses</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Courses</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Programs We Offer</h2>
+                <p>Choose from 50+ undergraduate and postgraduate programs across diverse disciplines.</p>
+            </div>
+
+            <!-- Course Filter -->
+            <div class="gallery-filter mb-5 fade-in">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="ug">Undergraduate</button>
+                <button data-filter="pg">Postgraduate</button>
+                <button data-filter="diploma">Diploma</button>
+                <button data-filter="phd">Ph.D</button>
+            </div>
+
+            <div class="row">
+                <!-- ===== UG COURSES (8) ===== -->
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" alt="B.Tech CSE">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Tech Computer Science</h4>
+                            <p>Comprehensive 4-year program covering AI, ML, data science, cybersecurity, and software engineering.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 4 Years</span>
+                                <span><i class="fas fa-users"></i> 120 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.2L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=80" alt="B.Tech ECE">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Tech Electronics & Communication</h4>
+                            <p>Study VLSI design, embedded systems, IoT, and wireless communication technologies.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 4 Years</span>
+                                <span><i class="fas fa-users"></i> 90 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.1L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&q=80" alt="BBA">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Bachelor of Business Administration</h4>
+                            <p>Build strong business fundamentals with specializations in finance, marketing, and HR.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3 Years</span>
+                                <span><i class="fas fa-users"></i> 100 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹80K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&q=80" alt="B.Tech Mechanical">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Tech Mechanical Engineering</h4>
+                            <p>Core program covering robotics, thermal engineering, CAD/CAM, and manufacturing processes.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 4 Years</span>
+                                <span><i class="fas fa-users"></i> 90 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.0L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1541888946425-d81bb99f2c62?w=400&q=80" alt="B.Tech Civil">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Tech Civil Engineering</h4>
+                            <p>Study structural design, transportation, geotechnical engineering, and sustainable construction.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 4 Years</span>
+                                <span><i class="fas fa-users"></i> 80 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.0L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&q=80" alt="BA LLB">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>BA LLB (Integrated)</h4>
+                            <p>Five-year integrated law program with moot court, legal aid clinic, and internship opportunities.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 5 Years</span>
+                                <span><i class="fas fa-users"></i> 70 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹90K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1576444356170-66073fbef935?w=400&q=80" alt="B.Com">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Com (Hons)</h4>
+                            <p>Rigorous program in accounting, finance, taxation, and business analytics with industry exposure.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3 Years</span>
+                                <span><i class="fas fa-users"></i> 100 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹60K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item ug">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1530210124550-912dc138b3f4?w=400&q=80" alt="B.Sc">
+                            <span class="course-card-badge">UG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>B.Sc (Hons) Computer Science</h4>
+                            <p>In-depth study of programming, algorithms, databases, and theoretical computer science.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3 Years</span>
+                                <span><i class="fas fa-users"></i> 80 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹60K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PG COURSES (6) ===== -->
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&q=80" alt="MBA">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Master of Business Administration</h4>
+                            <p>Accelerate your career with our industry-integrated MBA program with global exposure.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 2 Years</span>
+                                <span><i class="fas fa-users"></i> 90 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹2.5L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&q=80" alt="M.Tech">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>M.Tech Computer Science</h4>
+                            <p>Advanced program focusing on research, machine learning, and software architecture.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 2 Years</span>
+                                <span><i class="fas fa-users"></i> 60 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.5L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&q=80" alt="M.Sc">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>M.Sc Data Science</h4>
+                            <p>Intensive program covering statistical analysis, big data, and predictive modeling.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 2 Years</span>
+                                <span><i class="fas fa-users"></i> 50 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.2L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=400&q=80" alt="M.Tech VLSI">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>M.Tech VLSI Design</h4>
+                            <p>Specialized program in VLSI design, semiconductor technology, and chip fabrication.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 2 Years</span>
+                                <span><i class="fas fa-users"></i> 40 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.4L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&q=80" alt="MA">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>MA Economics</h4>
+                            <p>Advanced study of microeconomics, macroeconomics, econometrics, and development economics.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 2 Years</span>
+                                <span><i class="fas fa-users"></i> 50 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹60K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item pg">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=400&q=80" alt="LLM">
+                            <span class="course-card-badge">PG</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>LLM (Master of Laws)</h4>
+                            <p>Specializations in constitutional law, corporate law, criminal law, and international law.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 1 Year</span>
+                                <span><i class="fas fa-users"></i> 40 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹1.0L/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== DIPLOMA COURSES (4) ===== -->
+                <div class="col-lg-4 col-md-6 stagger-item diploma">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=400&q=80" alt="Diploma">
+                            <span class="course-card-badge">Diploma</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Diploma in Web Development</h4>
+                            <p>Hands-on program covering HTML, CSS, JavaScript, React, and backend technologies.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 1 Year</span>
+                                <span><i class="fas fa-users"></i> 40 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹50K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item diploma">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&q=80" alt="Diploma AI">
+                            <span class="course-card-badge">Diploma</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Diploma in AI & ML</h4>
+                            <p>Practical training in artificial intelligence, machine learning, and neural networks.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 1 Year</span>
+                                <span><i class="fas fa-users"></i> 30 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹60K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item diploma">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&q=80" alt="Diploma Marketing">
+                            <span class="course-card-badge">Diploma</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Diploma in Digital Marketing</h4>
+                            <p>Learn SEO, SEM, social media marketing, content strategy, and analytics tools.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 6 Months</span>
+                                <span><i class="fas fa-users"></i> 35 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹40K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item diploma">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="Diploma Data Science">
+                            <span class="course-card-badge">Diploma</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Diploma in Data Science</h4>
+                            <p>Comprehensive training in Python, SQL, data visualization, and machine learning.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 1 Year</span>
+                                <span><i class="fas fa-users"></i> 30 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> ₹55K/yr</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Ph.D COURSES (4) ===== -->
+                <div class="col-lg-4 col-md-6 stagger-item phd">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b0?w=400&q=80" alt="Ph.D">
+                            <span class="course-card-badge">Ph.D</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Ph.D in Computer Science</h4>
+                            <p>Research-focused doctoral program with generous fellowships and international collaborations.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3-5 Years</span>
+                                <span><i class="fas fa-users"></i> 20 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> Fellowship</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item phd">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1564325724739-bae0bd08762c?w=400&q=80" alt="Ph.D Physics">
+                            <span class="course-card-badge">Ph.D</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Ph.D in Physics</h4>
+                            <p>Research in quantum mechanics, condensed matter physics, astrophysics, and photonics.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3-5 Years</span>
+                                <span><i class="fas fa-users"></i> 15 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> Fellowship</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item phd">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&q=80" alt="Ph.D Management">
+                            <span class="course-card-badge">Ph.D</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Ph.D in Management</h4>
+                            <p>Doctoral research in finance, marketing, organizational behavior, and strategic management.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3-5 Years</span>
+                                <span><i class="fas fa-users"></i> 15 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> Fellowship</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 stagger-item phd">
+                    <div class="course-card">
+                        <div class="course-card-img">
+                            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=400&q=80" alt="Ph.D Chemistry">
+                            <span class="course-card-badge">Ph.D</span>
+                        </div>
+                        <div class="course-card-body">
+                            <h4>Ph.D in Chemistry</h4>
+                            <p>Advanced research in organic synthesis, materials chemistry, and computational chemistry.</p>
+                            <div class="course-card-details">
+                                <span><i class="fas fa-clock"></i> 3-5 Years</span>
+                                <span><i class="fas fa-users"></i> 12 Seats</span>
+                                <span><i class="fas fa-rupee-sign"></i> Fellowship</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-bg">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center fade-in">
+                    <h3 class="mb-3" style="color:var(--primary);font-weight:700;">Ready to Begin Your Journey?</h3>
+                    <p class="mb-4">Take the next step toward a brighter future. Apply now for the academic year 2026-27.</p>
+                    <a href="admissions.html" class="btn btn-primary-custom">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <img src="images/logo.png" alt="College Logo" height="60" onerror="this.style.display='none'">
+                        <div><h5 style="margin-bottom:0; padding-bottom:0;">National College</h5><small style="color:var(--accent);">of Excellence</small></div>
+                    </div>
+                    <p>National College is committed to providing world-class education and nurturing future leaders.</p>
+                    <div class="footer-social mt-3">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 fade-in">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                        <li><a href="admissions.html"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+                        <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Education Avenue, New Delhi - 110001</li>
+                        <li><i class="fas fa-phone-alt"></i> +91-123-456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@nationalcollege.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe to get the latest updates and news.</p>
+                    <div class="footer-newsletter">
+                        <form>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <button type="submit" class="btn">Subscribe <i class="fas fa-paper-plane ms-1"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6"><p>&copy; 2026 National College. All Rights Reserved.</p></div>
+                    <div class="col-md-6 text-md-end"><p>Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> by National College Team</p></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+</html>
+

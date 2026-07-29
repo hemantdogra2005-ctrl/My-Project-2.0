@@ -1,0 +1,618 @@
+/* ============================================
+   COLLEGE WEBSITE - Responsive Stylesheet
+   ============================================ */
+
+/* ----- Extra Large Devices (1400px and up) ----- */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero-content h1 {
+        font-size: 64px;
+    }
+}
+
+/* ----- Large Devices (1200px to 1399px) ----- */
+@media (max-width: 1399px) {
+    .hero-content h1 {
+        font-size: 52px;
+    }
+    
+    .course-card-img {
+        height: 200px;
+    }
+}
+
+/* ----- Medium-Large Devices (992px to 1199px) ----- */
+@media (max-width: 1199px) {
+    .hero-content h1 {
+        font-size: 46px;
+    }
+    
+    .hero-content p {
+        font-size: 18px;
+    }
+    
+    .stat-item h3 {
+        font-size: 40px;
+    }
+    
+    .course-card-body h4 {
+        font-size: 18px;
+    }
+    
+    .navbar-brand .brand-text h4 {
+        font-size: 18px;
+    }
+}
+
+/* ----- Tablet Devices (768px to 991px) ----- */
+@media (max-width: 991px) {
+    /* Navigation */
+    .navbar-collapse {
+        background: var(--white);
+        padding: 20px;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-lg);
+        margin-top: 15px;
+    }
+    
+    .nav-link {
+        padding: 12px 16px !important;
+        border-radius: 5px;
+    }
+    
+    .nav-link:hover {
+        background: var(--gray-100);
+    }
+    
+    .nav-link::after {
+        display: none;
+    }
+    
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid var(--gray-200);
+    }
+    
+    .navbar-nav .nav-item:last-child {
+        border-bottom: none;
+    }
+    
+    .theme-toggle {
+        margin: 10px 0;
+    }
+    
+    .search-bar {
+        margin: 10px 0;
+    }
+    
+    .search-bar input {
+        width: 100%;
+    }
+    
+    .search-bar input:focus {
+        width: 100%;
+    }
+    
+    /* Hero */
+    .hero-section {
+        min-height: 70vh;
+    }
+    
+    .hero-content {
+        padding: 60px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 38px;
+    }
+    
+    .hero-content p {
+        font-size: 17px;
+    }
+    
+    /* About */
+    .about-experience {
+        position: relative;
+        bottom: 0;
+        right: 0;
+        margin-top: 20px;
+    }
+    
+    .about-experience h3 {
+        font-size: 36px;
+    }
+    
+    /* Features Grid */
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Stats */
+    .stat-item {
+        padding: 20px;
+    }
+    
+    .stat-item h3 {
+        font-size: 36px;
+    }
+    
+    /* Cards */
+    .dept-card,
+    .course-card,
+    .faculty-card {
+        margin-bottom: 25px;
+    }
+    
+    /* Events */
+    .event-card {
+        flex-direction: column;
+    }
+    
+    .event-date {
+        min-width: auto;
+        flex-direction: row;
+        gap: 15px;
+        align-items: center;
+        padding: 15px 20px;
+    }
+    
+    .event-date h3 {
+        font-size: 28px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding-top: 60px;
+    }
+    
+    .footer h5 {
+        margin-top: 25px;
+    }
+    
+    .footer-bottom {
+        margin-top: 40px;
+    }
+    
+    /* Page Banner */
+    .page-banner {
+        padding: 110px 0 60px;
+    }
+    
+    .page-banner h1 {
+        font-size: 36px;
+    }
+    
+    /* Contact Cards */
+    .contact-info-card {
+        margin-bottom: 25px;
+    }
+    
+    /* Auth */
+    .auth-card {
+        margin: 20px;
+    }
+}
+
+/* ----- Mobile Devices (576px to 767px) ----- */
+@media (max-width: 767px) {
+    /* Typography */
+    .section-padding {
+        padding: 60px 0;
+    }
+    
+    .section-title {
+        margin-bottom: 40px;
+    }
+    
+    .section-title h2 {
+        font-size: 30px;
+    }
+    
+    .section-title p {
+        font-size: 15px;
+    }
+    
+    /* Top Bar */
+    .top-bar {
+        display: none;
+    }
+    
+    /* Hero */
+    .hero-section {
+        min-height: 60vh;
+    }
+    
+    .hero-content {
+        padding: 40px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 30px;
+    }
+    
+    .hero-content p {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .hero-buttons .btn {
+        padding: 10px 25px;
+        font-size: 13px;
+        margin: 5px;
+    }
+    
+    /* Slider Navigation */
+    .slider-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+    
+    .slider-arrow.prev { left: 10px; }
+    .slider-arrow.next { right: 10px; }
+    
+    .slider-nav {
+        bottom: 20px;
+    }
+    
+    /* Stats */
+    .stats-section {
+        padding: 50px 0;
+    }
+    
+    .stat-item {
+        padding: 15px;
+    }
+    
+    .stat-item i {
+        font-size: 36px;
+    }
+    
+    .stat-item h3 {
+        font-size: 32px;
+    }
+    
+    /* Cards */
+    .course-card-img {
+        height: 200px;
+    }
+    
+    .dept-card {
+        padding: 30px 20px;
+    }
+    
+    .faculty-card-img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    /* Testimonials */
+    .testimonial-card {
+        padding: 25px;
+    }
+    
+    /* FAQ */
+    .faq-question {
+        font-size: 14px;
+        padding: 15px 20px;
+    }
+    
+    .faq-answer p {
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+    
+    /* Gallery */
+    .gallery-item img {
+        height: 220px;
+    }
+    
+    .gallery-filter button {
+        padding: 6px 18px;
+        font-size: 13px;
+        margin: 3px;
+    }
+    
+    /* Contact Form */
+    .contact-form {
+        padding: 25px;
+    }
+    
+    .admission-form {
+        padding: 25px;
+    }
+    
+    /* Auth */
+    .auth-header {
+        padding: 30px 20px;
+    }
+    
+    .auth-header h3 {
+        font-size: 24px;
+    }
+    
+    .auth-body {
+        padding: 25px;
+    }
+    
+    /* Notice Board */
+    .notice-board {
+        padding: 20px;
+    }
+    
+    .notice-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .notice-date {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 5px 15px;
+        min-width: auto;
+    }
+    
+    .notice-date span {
+        font-size: 16px;
+    }
+    
+    /* Page Banner */
+    .page-banner {
+        padding: 100px 0 50px;
+    }
+    
+    .page-banner h1 {
+        font-size: 28px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding-top: 50px;
+    }
+    
+    .footer-bottom {
+        margin-top: 30px;
+        padding: 20px 0;
+    }
+    
+    .footer-bottom .col-md-6 {
+        text-align: center !important;
+        margin-bottom: 15px;
+    }
+    
+    .footer-social {
+        text-align: center !important;
+    }
+    
+    /* Map */
+    .map-container iframe {
+        height: 300px;
+    }
+    
+    /* Back to Top */
+    #backToTop {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* ----- Small Mobile Devices (up to 575px) ----- */
+@media (max-width: 575px) {
+    /* Container Padding */
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    /* Typography */
+    .section-title h2 {
+        font-size: 26px;
+    }
+    
+    .section-title h2::after {
+        width: 60px;
+    }
+    
+    /* Hero */
+    .hero-content h1 {
+        font-size: 26px;
+    }
+    
+    .hero-content p {
+        font-size: 14px;
+    }
+    
+    .hero-buttons .btn {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+    
+    /* Stats */
+    .stat-item {
+        padding: 20px 15px;
+    }
+    
+    .stat-item h3 {
+        font-size: 28px;
+    }
+    
+    .stat-item p {
+        font-size: 13px;
+    }
+    
+    /* Cards */
+    .course-card-body {
+        padding: 20px;
+    }
+    
+    .course-card-details {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .dept-card {
+        padding: 25px 15px;
+    }
+    
+    /* Events */
+    .event-card {
+        padding: 20px;
+    }
+    
+    .event-date {
+        padding: 10px 15px;
+    }
+    
+    .event-date h3 {
+        font-size: 22px;
+    }
+    
+    .event-date span {
+        font-size: 12px;
+    }
+    
+    .event-info h5 {
+        font-size: 18px;
+    }
+    
+    .event-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    /* Gallery */
+    .gallery-item img {
+        height: 200px;
+    }
+    
+    .gallery-filter button {
+        padding: 5px 15px;
+        font-size: 12px;
+    }
+    
+    /* About */
+    .about-text h3 {
+        font-size: 24px;
+    }
+    
+    /* Testimonials */
+    .testimonial-card {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .testimonial-author {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    /* Contact */
+    .contact-form {
+        padding: 20px;
+    }
+    
+    .admission-form {
+        padding: 20px;
+    }
+    
+    /* Auth */
+    .auth-card {
+        margin: 10px;
+    }
+    
+    .auth-body {
+        padding: 20px;
+    }
+    
+    /* Page Banner */
+    .page-banner {
+        padding: 90px 0 40px;
+    }
+    
+    .page-banner h1 {
+        font-size: 24px;
+    }
+    
+    .page-banner .breadcrumb-item {
+        font-size: 13px;
+    }
+    
+    /* Notice Board */
+    .notice-board h4 {
+        font-size: 20px;
+    }
+    
+    .notice-text {
+        font-size: 14px;
+    }
+    
+    /* Map */
+    .map-container iframe {
+        height: 250px;
+    }
+    
+    /* Slider */
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+    
+    .slider-dot {
+        width: 10px;
+        height: 10px;
+    }
+    
+    /* Course Card Badge */
+    .course-card-badge {
+        font-size: 11px;
+        padding: 4px 12px;
+    }
+    
+    /* Placements */
+    .placement-card {
+        padding: 20px;
+    }
+    
+    .placement-card img {
+        height: 60px;
+    }
+}
+
+/* ----- Print Styles ----- */
+@media print {
+    .navbar,
+    .top-bar,
+    .slider-arrow,
+    .slider-nav,
+    #backToTop,
+    .footer-newsletter,
+    .footer-social {
+        display: none !important;
+    }
+    
+    .hero-section {
+        min-height: auto;
+        padding: 40px 0;
+    }
+    
+    .page-banner {
+        padding: 40px 0;
+    }
+    
+    .section-padding {
+        padding: 40px 0;
+    }
+    
+    .footer {
+        padding-top: 30px;
+    }
+}
+
